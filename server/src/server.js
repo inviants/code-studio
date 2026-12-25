@@ -24,7 +24,6 @@ app.use(
   cors({
     origin: [
       "https://enriched-sandybrown-goshawk-90.hostingersite.com",
-      
     ],
     credentials: true,
   })
@@ -60,8 +59,13 @@ app.get("/api/health", async (req, res) => {
 });
 
 app.use("/api/auth", authRoutes);
-app.use("/api/admin", adminRoutes);
+
+// Admin problem routes: admin and super_admin
 app.use("/api/admin/problems", adminProblemRoutes);
+
+// Admin management routes: super_admin only
+app.use("/api/admin", adminRoutes);
+
 app.use("/api/problems", problemRoutes);
 app.use("/api/submissions", submissionRoutes);
 app.use("/api/run", runRoutes);
