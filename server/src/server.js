@@ -22,7 +22,10 @@ app.use(helmet());
 
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || "https://enriched-sandybrown-goshawk-90.hostingersite.com" ,
+    origin: [
+      "https://enriched-sandybrown-goshawk-90.hostingersite.com",
+      
+    ],
     credentials: true,
   })
 );
