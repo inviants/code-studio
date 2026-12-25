@@ -22,7 +22,7 @@ app.use(helmet());
 
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || "https://enriched-sandybrown-goshawk-90.hostingersite.com/code-studio" ,
+    origin: process.env.CLIENT_URL || "https://enriched-sandybrown-goshawk-90.hostingersite.com" ,
     credentials: true,
   })
 );
